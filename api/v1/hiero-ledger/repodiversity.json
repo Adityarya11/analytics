@@ -494,7 +494,7 @@
  ],
  "row_count": 45,
  "label": "Maintainers",
- "generated_at": "2026-11-26T18:56:27.826291+00:00",
+ "generated_at": "2026-12-02T06:37:26.764205+00:00",
  "stale": false,
  "group": "Organisation diversity",
  "variants": [
@@ -994,7 +994,7 @@
    ],
    "row_count": 45,
    "label": "Maintainers",
-   "generated_at": "2026-11-26T18:56:27.826291+00:00",
+   "generated_at": "2026-12-02T06:37:26.764205+00:00",
    "stale": false
   },
   {
@@ -1323,7 +1323,7 @@
    ],
    "row_count": 28,
    "label": "Committers",
-   "generated_at": "2026-11-26T18:56:28.511236+00:00",
+   "generated_at": "2026-12-02T06:37:27.265680+00:00",
    "stale": false
   }
  ],

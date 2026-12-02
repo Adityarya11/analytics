@@ -341,10 +341,10 @@
  "issues_url": "https://github.com/hiero-hackers/analytics/issues",
  "wip": true,
  "version": "v1",
- "generated_at": "2026-11-26T18:58:34.609665+00:00",
+ "generated_at": "2026-12-02T06:39:44.546413+00:00",
  "provenance": {
   "git_sha": "8fd9548",
-  "data_as_of": "2026-11-26T18:48:01.792688+00:00"
+  "data_as_of": "2026-12-02T06:30:02.263400+00:00"
  },
  "orgs": {
   "hiero-ledger": {
@@ -353,7 +353,7 @@
      "id": "profiles",
      "macro": "Contributors",
      "title": "All contributors",
-     "row_count": 1538,
+     "row_count": 1542,
      "path": "hiero-ledger/profiles.json"
     },
     {
@@ -367,7 +367,7 @@
      "id": "understaffed",
      "macro": "Governance",
      "title": "Repos with one or fewer active maintainers",
-     "row_count": 14,
+     "row_count": 13,
      "path": "hiero-ledger/understaffed.json"
     },
     {
@@ -402,14 +402,14 @@
      "id": "teamrepo",
      "macro": "Governance",
      "title": "Team activity by repo",
-     "row_count": 3008,
+     "row_count": 3012,
      "path": "hiero-ledger/teamrepo.json"
     },
     {
      "id": "tscrepo",
      "macro": "Governance",
      "title": "TSC activity by repo",
-     "row_count": 110,
+     "row_count": 111,
      "path": "hiero-ledger/tscrepo.json"
     },
     {
@@ -460,7 +460,7 @@
      "id": "hip-evidence",
      "macro": "HIPs",
      "title": "Evidence (per PR)",
-     "row_count": 872,
+     "row_count": 873,
      "path": "hiero-ledger/hip-evidence.json"
     },
     {
@@ -609,7 +609,7 @@
           "Sum the weighted score per repository per month \u2014 each event counts once.",
           "Rank repositories by total, show the busiest 25, and colour each cell by its monthly score."
          ],
-         "width": 1712,
+         "width": 1791,
          "height": 1856
         }
        ],
@@ -1093,7 +1093,7 @@
      "download": {
       "name": "hip_adoption_funnel.csv",
       "path": "hiero-ledger/hip_adoption_funnel.csv",
-      "generated_at": "2026-11-26T18:57:48.648324+00:00"
+      "generated_at": "2026-12-02T06:38:48.255983+00:00"
      }
     },
     {
@@ -1167,7 +1167,7 @@
      "download": {
       "name": "hip_repo_engagement.csv",
       "path": "hiero-ledger/hip_repo_engagement.csv",
-      "generated_at": "2026-11-26T18:57:48.644875+00:00"
+      "generated_at": "2026-12-02T06:38:48.253425+00:00"
      }
     },
     {
@@ -1214,7 +1214,7 @@
           "Stack the per-check scores per repository, one colour per check, so a low total traces to a practice."
          ],
          "width": 2093,
-         "height": 2407
+         "height": 2470
         }
        ],
        "note": "Each repository's OpenSSF score split into its individual checks (one colour per check, e.g. Code-Review, Branch-Protection), so you can see which practices contribute.",
@@ -1314,7 +1314,7 @@
          "label": "1 month",
          "file": "charts/org/hiero-ledger/difficulty_by_repo_30d.png",
          "width": 2091,
-         "height": 1844
+         "height": 1781
         },
         {
          "label": "Week",
@@ -1385,7 +1385,7 @@
     "Contributors": [
      {
       "label": "contributors",
-      "value": 1538,
+      "value": 1542,
       "note": "Distinct people with any tracked activity in the organisation, all-time. The denominator for every percentage tile on this tab.",
       "methodology": [
        "Collect every tracked activity event: PRs opened, reviews, merges, issues opened, labels applied.",
@@ -1502,7 +1502,7 @@
      },
      {
       "label": "quiet permission-holders (180d+)",
-      "value": 102,
+      "value": 104,
       "note": "People holding a granted role who have had no tracked activity for 180 days or more \u2014 an access-hygiene list, not a judgement about the people on it.",
       "methodology": [
        "Take everyone holding a triage, committer, or maintainer role in any repository.",
@@ -1819,13 +1819,13 @@
           "Count the remaining open issues per repository, stacked by difficulty level."
          ],
          "width": 2093,
-         "height": 1468
+         "height": 1531
         },
         {
          "label": "1 year",
          "file": "charts/org/hiero-hackers/difficulty_by_repo_365d.png",
          "width": 2093,
-         "height": 1468
+         "height": 1531
         },
         {
          "label": "1 month",
@@ -1898,7 +1898,7 @@
      },
      {
       "label": "active last month %",
-      "value": "29%",
+      "value": "31%",
       "note": "The share of all-time contributors who did something in the last 30 days \u2014 a staleness check on the contributor base, not a measure of output.",
       "methodology": [
        "Take the 30-day activity table, which lists exactly the contributors active in that window.",
