@@ -222,16 +222,6 @@
    "organisations": "Hashgraph, LimeChain"
   },
   {
-   "repo": "solo-docs",
-   "maintainers": 8,
-   "distinct_orgs": 2,
-   "top_org": "Hashgraph",
-   "top_org_pct": 75,
-   "independent": 1,
-   "unknown": 0,
-   "organisations": "Hashgraph, DevLabs"
-  },
-  {
    "repo": "hiero-json-rpc-relay",
    "maintainers": 7,
    "distinct_orgs": 2,
@@ -240,6 +230,16 @@
    "independent": 0,
    "unknown": 0,
    "organisations": "Hashgraph, LimeChain"
+  },
+  {
+   "repo": "solo-docs",
+   "maintainers": 7,
+   "distinct_orgs": 2,
+   "top_org": "Hashgraph",
+   "top_org_pct": 71,
+   "independent": 1,
+   "unknown": 0,
+   "organisations": "Hashgraph, DevLabs"
   },
   {
    "repo": "hiero-cli",
@@ -270,26 +270,6 @@
    "independent": 0,
    "unknown": 0,
    "organisations": "LimeChain, Hashgraph"
-  },
-  {
-   "repo": "solo-charts",
-   "maintainers": 5,
-   "distinct_orgs": 2,
-   "top_org": "Hashgraph",
-   "top_org_pct": 60,
-   "independent": 1,
-   "unknown": 0,
-   "organisations": "Hashgraph, DevLabs"
-  },
-  {
-   "repo": "solo-containers",
-   "maintainers": 5,
-   "distinct_orgs": 2,
-   "top_org": "Hashgraph",
-   "top_org_pct": 60,
-   "independent": 1,
-   "unknown": 0,
-   "organisations": "Hashgraph, DevLabs"
   },
   {
    "repo": "hiero-gradle-conventions",
@@ -330,6 +310,26 @@
    "independent": 2,
    "unknown": 0,
    "organisations": "OpenElements, Hashgraph"
+  },
+  {
+   "repo": "solo-charts",
+   "maintainers": 4,
+   "distinct_orgs": 2,
+   "top_org": "Hashgraph",
+   "top_org_pct": 50,
+   "independent": 1,
+   "unknown": 0,
+   "organisations": "Hashgraph, DevLabs"
+  },
+  {
+   "repo": "solo-containers",
+   "maintainers": 4,
+   "distinct_orgs": 2,
+   "top_org": "Hashgraph",
+   "top_org_pct": 50,
+   "independent": 1,
+   "unknown": 0,
+   "organisations": "Hashgraph, DevLabs"
   },
   {
    "repo": "hiero-enterprise-java",
@@ -494,7 +494,7 @@
  ],
  "row_count": 45,
  "label": "Maintainers",
- "generated_at": "2026-12-06T17:43:00.211817+00:00",
+ "generated_at": "2026-12-12T02:10:47.590048+00:00",
  "stale": false,
  "group": "Organisation diversity",
  "variants": [
@@ -722,16 +722,6 @@
      "organisations": "Hashgraph, LimeChain"
     },
     {
-     "repo": "solo-docs",
-     "maintainers": 8,
-     "distinct_orgs": 2,
-     "top_org": "Hashgraph",
-     "top_org_pct": 75,
-     "independent": 1,
-     "unknown": 0,
-     "organisations": "Hashgraph, DevLabs"
-    },
-    {
      "repo": "hiero-json-rpc-relay",
      "maintainers": 7,
      "distinct_orgs": 2,
@@ -740,6 +730,16 @@
      "independent": 0,
      "unknown": 0,
      "organisations": "Hashgraph, LimeChain"
+    },
+    {
+     "repo": "solo-docs",
+     "maintainers": 7,
+     "distinct_orgs": 2,
+     "top_org": "Hashgraph",
+     "top_org_pct": 71,
+     "independent": 1,
+     "unknown": 0,
+     "organisations": "Hashgraph, DevLabs"
     },
     {
      "repo": "hiero-cli",
@@ -770,26 +770,6 @@
      "independent": 0,
      "unknown": 0,
      "organisations": "LimeChain, Hashgraph"
-    },
-    {
-     "repo": "solo-charts",
-     "maintainers": 5,
-     "distinct_orgs": 2,
-     "top_org": "Hashgraph",
-     "top_org_pct": 60,
-     "independent": 1,
-     "unknown": 0,
-     "organisations": "Hashgraph, DevLabs"
-    },
-    {
-     "repo": "solo-containers",
-     "maintainers": 5,
-     "distinct_orgs": 2,
-     "top_org": "Hashgraph",
-     "top_org_pct": 60,
-     "independent": 1,
-     "unknown": 0,
-     "organisations": "Hashgraph, DevLabs"
     },
     {
      "repo": "hiero-gradle-conventions",
@@ -830,6 +810,26 @@
      "independent": 2,
      "unknown": 0,
      "organisations": "OpenElements, Hashgraph"
+    },
+    {
+     "repo": "solo-charts",
+     "maintainers": 4,
+     "distinct_orgs": 2,
+     "top_org": "Hashgraph",
+     "top_org_pct": 50,
+     "independent": 1,
+     "unknown": 0,
+     "organisations": "Hashgraph, DevLabs"
+    },
+    {
+     "repo": "solo-containers",
+     "maintainers": 4,
+     "distinct_orgs": 2,
+     "top_org": "Hashgraph",
+     "top_org_pct": 50,
+     "independent": 1,
+     "unknown": 0,
+     "organisations": "Hashgraph, DevLabs"
     },
     {
      "repo": "hiero-enterprise-java",
@@ -994,7 +994,7 @@
    ],
    "row_count": 45,
    "label": "Maintainers",
-   "generated_at": "2026-12-06T17:43:00.211817+00:00",
+   "generated_at": "2026-12-12T02:10:47.590048+00:00",
    "stale": false
   },
   {
@@ -1323,7 +1323,7 @@
    ],
    "row_count": 28,
    "label": "Committers",
-   "generated_at": "2026-12-06T17:43:01.187396+00:00",
+   "generated_at": "2026-12-12T02:10:48.604709+00:00",
    "stale": false
   }
  ],
