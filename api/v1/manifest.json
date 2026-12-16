@@ -341,10 +341,10 @@
  "issues_url": "https://github.com/hiero-hackers/analytics/issues",
  "wip": true,
  "version": "v1",
- "generated_at": "2026-12-12T02:12:40.301534+00:00",
+ "generated_at": "2026-12-16T19:23:17.635891+00:00",
  "provenance": {
   "git_sha": "8fd9548",
-  "data_as_of": "2026-12-12T02:06:29.773731+00:00"
+  "data_as_of": "2026-12-12T02:08:10.687946+00:00"
  },
  "orgs": {
   "hiero-ledger": {
@@ -460,7 +460,7 @@
      "id": "hip-evidence",
      "macro": "HIPs",
      "title": "Evidence (per PR)",
-     "row_count": 874,
+     "row_count": 877,
      "path": "hiero-ledger/hip-evidence.json"
     },
     {
@@ -715,14 +715,14 @@
          "label": "1 month",
          "file": "charts/org/hiero-ledger/maintainer_pipeline_weekly.png",
          "note": "Each bar is an ISO week (Mon\u2013Sun), counting the distinct people active that week \u2014 once each, under the highest governance role they hold in any repo (general \u2192 triage \u2192 committer \u2192 maintainer). Counts are strictly per-week (not a trailing window), so the current week is week-to-date. Only the most recent 5 weeks are charted \u2014 the '1 month' span; full history stays in the CSV.",
-         "width": 2097,
+         "width": 2096,
          "height": 901
         },
         {
          "label": "Week",
          "file": "charts/org/hiero-ledger/maintainer_pipeline_daily.png",
          "note": "The narrowest view: the last seven days, one bar per day, same counting rule as the wider tabs. Useful for spotting whether a quiet week is quiet everywhere or just in one role; too short to read a trend from, which is what the 1 month and 1 year views are for. Today's bar covers activity so far today.",
-         "width": 2094,
+         "width": 2095,
          "height": 967
         }
        ],
@@ -774,7 +774,7 @@
         {
          "label": "Week",
          "file": "charts/org/hiero-ledger/maintainer_pipeline_by_repo_7d.png",
-         "width": 2206,
+         "width": 2176,
          "height": 1051
         }
        ],
@@ -1093,7 +1093,7 @@
      "download": {
       "name": "hip_adoption_funnel.csv",
       "path": "hiero-ledger/hip_adoption_funnel.csv",
-      "generated_at": "2026-12-12T02:11:57.385144+00:00"
+      "generated_at": "2026-12-16T19:22:31.913265+00:00"
      }
     },
     {
@@ -1167,7 +1167,7 @@
      "download": {
       "name": "hip_repo_engagement.csv",
       "path": "hiero-ledger/hip_repo_engagement.csv",
-      "generated_at": "2026-12-12T02:11:57.380712+00:00"
+      "generated_at": "2026-12-16T19:22:31.910520+00:00"
      }
     },
     {
@@ -1314,13 +1314,13 @@
          "label": "1 month",
          "file": "charts/org/hiero-ledger/difficulty_by_repo_30d.png",
          "width": 2091,
-         "height": 1656
+         "height": 1718
         },
         {
          "label": "Week",
          "file": "charts/org/hiero-ledger/difficulty_by_repo_7d.png",
-         "width": 2091,
-         "height": 1155
+         "width": 2093,
+         "height": 1280
         }
        ],
        "note": "Open issues per repository, stacked by difficulty level. Each tab limits to issues labelled with a difficulty (or newly created) within its span; 'All time' is the whole open backlog and 'Unknown' = open issues not yet triaged. Wider spans are the closest view of a repo's accumulated triage debt.",
@@ -1502,7 +1502,7 @@
      },
      {
       "label": "quiet permission-holders (180d+)",
-      "value": 104,
+      "value": 105,
       "note": "People holding a granted role who have had no tracked activity for 180 days or more \u2014 an access-hygiene list, not a judgement about the people on it.",
       "methodology": [
        "Take everyone holding a triage, committer, or maintainer role in any repository.",
@@ -1832,12 +1832,6 @@
          "file": "charts/org/hiero-hackers/difficulty_by_repo_30d.png",
          "width": 2095,
          "height": 901
-        },
-        {
-         "label": "Week",
-         "file": "charts/org/hiero-hackers/difficulty_by_repo_7d.png",
-         "width": 2095,
-         "height": 901
         }
        ],
        "note": "Open issues per repository, stacked by difficulty level. Each tab limits to issues labelled with a difficulty (or newly created) within its span; 'All time' is the whole open backlog and 'Unknown' = open issues not yet triaged. Wider spans are the closest view of a repo's accumulated triage debt.",
@@ -1898,7 +1892,7 @@
      },
      {
       "label": "active last month %",
-      "value": "27%",
+      "value": "25%",
       "note": "The share of all-time contributors who did something in the last 30 days \u2014 a staleness check on the contributor base, not a measure of output.",
       "methodology": [
        "Take the 30-day activity table, which lists exactly the contributors active in that window.",
